@@ -8,4 +8,5 @@ console-filter:
     - Disconnecting
     - lost connection
     - authlib
-    - GameProfile```
+    - GameProfile
+```
