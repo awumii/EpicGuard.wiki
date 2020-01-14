@@ -1,0 +1,13 @@
+# If a player doesen't send MC|Brand packet in 2 seconds after join,
+# he will be kicked. Normal clients send this packet after join, but bots doesen't
+# WARN: Disable this if you are using ViaVersion or ProtocolSupport!
+channel-verification:
+  enabled: true
+  punish: kick {PLAYER} &cException occurred in your connection, please rejoin!
+# If a player send MC|Brand packet with value listed below, he will be kicked.
+# Normal (Vanilla) clients use 'vanilla'
+blocked-brands:
+  enabled: true
+  punish: kick {PLAYER} &cYour client is not allowed on this server!
+  list:
+    - some_blocked_brand
