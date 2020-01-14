@@ -16,4 +16,5 @@ heuristics:
   # Minimal difference between current attack speed and fastest attack speed detected
   # during current bot-attack. Default value is equal to speed.connection in 'config.yml'.
   # You can experiment with this value, and see what value is best for detecting attacks.
-  min-difference: 7```
+  min-difference: 7
+```
