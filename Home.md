@@ -1,2 +1,1 @@
-# Under Construction
-The wiki will be completed in the future.
+# [Moved to GitBook](https://neox.gitbook.io/epicguard-wiki/)
